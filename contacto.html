@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto | Armonía Premium</title>
+    <meta name="description" content="Contacta a Armonía Premium para pedir información o una cotización para tu evento.">
+    <meta name="author" content="Facundo Sepúlveda">
+    <meta name="keywords" content="música en vivo, artistas para eventos, bodas, Puerto Vallarta, Armonía Premium">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Contacto | Armonía Premium">
+    <meta property="og:description" content="Contacta a Armonía Premium para pedir información o una cotización para tu evento.">
+    <meta property="og:image" content="https://facundosepulveda4376.github.io/armonia-premium/assets/img/grupo.jpg">
+    <meta property="og:url" content="https://facundosepulveda4376.github.io/armonia-premium/contacto.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&amp;family=Inter:wght@400;500;600&amp;display=swap">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+
+
+
+    <header class="header">
+        <nav class="header--nav">
+            <a class="header--marca fuente--serif" href="index.html">Armonía Premium</a>
+            <ul class="header--links">
+                <li><a class="header--link txt--2 medium" href="index.html">Inicio</a></li>
+                <li><a class="header--link txt--2 medium" href="nosotros.html">Nosotros</a></li>
+                <li><a class="header--link txt--2 medium" href="artistas.html">Artistas</a></li>
+                <li><a class="header--link txt--2 medium" href="galeria.html">Galería</a></li>
+                <li><a class="header--link txt--2 medium activo" href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="header--menu">
+                <button class="header--menu--boton txt--2 medium" type="button">Menú</button>
+                <ul class="header--menu--panel">
+                    <li><a class="header--menu--link txt--3 medium" href="index.html">Inicio</a></li>
+                    <li><a class="header--menu--link txt--3 medium" href="nosotros.html">Nosotros</a></li>
+                    <li><a class="header--menu--link txt--3 medium" href="artistas.html">Artistas</a></li>
+                    <li><a class="header--menu--link txt--3 medium" href="galeria.html">Galería</a></li>
+                    <li><a class="header--menu--link txt--3 medium activo" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <main id="contenido">
+        <section class="contacto--hero">
+            <div class="contenedor">
+                <h1>Contacto</h1>
+                <p class="contacto--hero--texto txt--4">¿Buscas artistas para tu próximo evento? Cuéntanos qué necesitas y te enviamos una cotización sin compromiso en 24 horas.</p>
+            </div>
+        </section>
+
+
+
+        <section class="contacto--principal">
+            <div class="contacto--contenido contenedor">
+                <form class="contacto--formulario" action="mailto:armoniapremium1@gmail.com" method="post" enctype="text/plain">
+                    <h2 class="contacto--formulario--titulo">Solicita tu cotización</h2>
+                    <div class="contacto--fila">
+                        <div class="campo--grupo--1">
+                            <label class="campo--label--1 txt--2 medium" for="contacto--nombre">Nombre</label>
+                            <input class="campo--1" id="contacto--nombre" name="nombre" type="text" autocomplete="name" required>
+                        </div>
+                        <div class="campo--grupo--1">
+                            <label class="campo--label--1 txt--2 medium" for="contacto--correo">Correo</label>
+                            <input class="campo--1" id="contacto--correo" name="correo" type="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="contacto--fila">
+                        <div class="campo--grupo--1">
+                            <label class="campo--label--1 txt--2 medium" for="contacto--telefono">Teléfono <span class="color--2 regular">(opcional)</span></label>
+                            <input class="campo--1" id="contacto--telefono" name="telefono" type="tel" autocomplete="tel">
+                        </div>
+                        <div class="campo--grupo--1">
+                            <label class="campo--label--1 txt--2 medium" for="contacto--evento">Tipo de evento</label>
+                            <select class="campo--1" id="contacto--evento" name="evento" required>
+                                <option value="">Elige una opción</option>
+                                <option>Boda</option>
+                                <option>XV años</option>
+                                <option>Fiesta privada</option>
+                                <option>Evento gastronómico</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="contacto--fila">
+                        <div class="campo--grupo--1">
+                            <label class="campo--label--1 txt--2 medium" for="contacto--fecha">Fecha del evento</label>
+                            <input class="campo--1" id="contacto--fecha" name="fecha" type="date">
+                        </div>
+                        <div class="campo--grupo--1">
+                            <label class="campo--label--1 txt--2 medium" for="contacto--lugar">Lugar <span class="color--2 regular">(opcional)</span></label>
+                            <input class="campo--1" id="contacto--lugar" name="lugar" type="text" placeholder="Ej. Nuevo Vallarta">
+                        </div>
+                    </div>
+                    <div class="campo--grupo--1">
+                        <label class="campo--label--1 txt--2 medium" for="contacto--mensaje">Mensaje</label>
+                        <textarea class="campo--1 campo--area--1" id="contacto--mensaje" name="mensaje" rows="6" required></textarea>
+                        <small class="campo--ayuda--1 txt--1" id="contacto--mensaje--ayuda">Cuéntanos el número de invitados, el horario y qué ambiente buscas. Al enviar se abrirá tu programa de correo con el mensaje listo.</small>
+                    </div>
+                    <button class="contacto--enviar boton--1 txt--2 medium" type="submit">Enviar <span class="boton--1--flecha">&rarr;</span></button>
+                </form>
+                <div class="contacto--datos">
+                    <h2 class="contacto--datos--titulo txt--6">También puedes escribirnos</h2>
+                    <ul class="lista--3">
+                        <li class="lista--3--item">
+                            <h3 class="contacto--dato--titulo lista--3--titulo">Correo</h3>
+                            <p class="lista--3--texto txt--3"><a class="contacto--link" href="mailto:armoniapremium1@gmail.com">armoniapremium1@gmail.com</a></p>
+                        </li>
+                        <li class="lista--3--item">
+                            <h3 class="contacto--dato--titulo lista--3--titulo">WhatsApp</h3>
+                            <p class="lista--3--texto txt--3"><a class="contacto--link" href="https://wa.me/523221398714">+52 322 139 8714</a> o <a class="contacto--link" href="https://wa.me/5213227799613">+52 1 322 779 9613</a></p>
+                        </li>
+                        <li class="lista--3--item">
+                            <h3 class="contacto--dato--titulo lista--3--titulo">Instagram</h3>
+                            <p class="lista--3--texto txt--3"><a class="contacto--link" href="https://www.instagram.com/armonia_premium/">@armonia_premium</a></p>
+                        </li>
+                        <li class="lista--3--item">
+                            <h3 class="contacto--dato--titulo lista--3--titulo">Facebook</h3>
+                            <p class="lista--3--texto txt--3"><a class="contacto--link" href="https://www.facebook.com/p/Armonia-Premium-61596739015543/">@armonia_premium</a></p>
+                        </li>
+                        <li class="lista--3--item">
+                            <h3 class="contacto--dato--titulo lista--3--titulo">Dirección</h3>
+                            <p class="lista--3--texto txt--3">Vallarta, Jalisco</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <footer class="footer">
+        <div class="contenedor">
+            <img class="footer--marca" src="assets/img/armonia-letras.webp" width="1065" height="176" alt="Armonía Premium" loading="lazy">
+            <div class="footer--datos">
+                <div class="footer--columna txt--2">
+                    <p class="footer--titulo txt--1">Armonía Premium</p>
+                    <p>Deivis Turiño</p>
+                    <p>Vallarta, Jalisco</p>
+                </div>
+                <div class="footer--columna txt--2">
+                    <p class="footer--titulo txt--1">Contacto</p>
+                    <a class="footer--link" href="tel:+523221398714">Teléfono: +52 322 139 8714</a>
+                    <a class="footer--link" href="mailto:armoniapremium1@gmail.com">E-mail: armoniapremium1@gmail.com</a>
+                </div>
+                <nav class="footer--columna txt--2">
+                    <p class="footer--titulo txt--1">Páginas</p>
+                    <ul class="footer--lista">
+                        <li><a class="footer--link" href="index.html">Inicio</a></li>
+                        <li><a class="footer--link" href="nosotros.html">Nosotros</a></li>
+                        <li><a class="footer--link" href="artistas.html">Artistas</a></li>
+                        <li><a class="footer--link" href="galeria.html">Galería</a></li>
+                        <li><a class="footer--link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+                <div class="footer--columna txt--2">
+                    <p class="footer--titulo txt--1">Redes</p>
+                    <ul class="redes--1">
+                        <li><a class="redes--1--link" href="https://www.instagram.com/armonia_premium/"><img class="redes--1--icono" src="assets/iconos/instagram.webp" width="20" height="20" alt="Instagram"></a></li>
+                        <li><a class="redes--1--link" href="https://www.facebook.com/p/Armonia-Premium-61596739015543/"><img class="redes--1--icono" src="assets/iconos/facebook.webp" width="20" height="20" alt="Facebook"></a></li>
+                        <li><a class="redes--1--link" href="https://wa.me/523221398714"><img class="redes--1--icono" src="assets/iconos/whatsapp.webp" width="20" height="20" alt="WhatsApp"></a></li>
+                        <li><a class="redes--1--link" href="mailto:armoniapremium1@gmail.com"><img class="redes--1--icono" src="assets/iconos/correo.webp" width="20" height="20" alt="Correo"></a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer--legal txt--1">&copy; Armonía Premium. Vallarta, Jalisco.</p>
+        </div>
+    </footer>
+    <script src="js/menu.js"></script>
+</body>
+</html>
